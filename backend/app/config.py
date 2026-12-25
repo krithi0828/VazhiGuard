@@ -12,6 +12,7 @@ class Settings(BaseSettings):
     cors_origins: str = "http://localhost:5173"
 
     firebase_project_id: str | None = None
+    firebase_service_account_json: str | None = None
     google_application_credentials: str | None = None
     firestore_emulator_host: str | None = None
 
@@ -32,7 +33,8 @@ class Settings(BaseSettings):
     @property
     def firestore_configured(self) -> bool:
         return bool(
-            self.google_application_credentials
+            self.firebase_service_account_json
+            or self.google_application_credentials
             or self.firestore_emulator_host
             or self.firebase_project_id
         )
