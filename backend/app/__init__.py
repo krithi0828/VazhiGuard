@@ -1,0 +1,1 @@
+"""VazhiGuard FastAPI backend package."""

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "resp-mock-001",
+    "name": "Mock Ambulance Unit 1",
+    "type": "ambulance",
+    "available": true,
+    "location": {
+      "latitude": 13.0732,
+      "longitude": 80.2609
+    },
+    "contactNumber": "+91-00000-00001"
+  },
+  {
+    "id": "resp-mock-002",
+    "name": "Mock Patrol Unit 2",
+    "type": "police",
+    "available": false,
+    "location": {
+      "latitude": 13.085,
+      "longitude": 80.275
+    },
+    "contactNumber": "+91-00000-00002"
+  }
+]

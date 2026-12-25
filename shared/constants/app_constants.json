@@ -1,0 +1,37 @@
+{
+  "appName": "VazhiGuard",
+  "version": "0.1.0",
+  "api": {
+    "prefix": "/api",
+    "healthPath": "/api/health"
+  },
+  "incidentStatuses": [
+    "reported",
+    "acknowledged",
+    "dispatched",
+    "resolved",
+    "cancelled"
+  ],
+  "incidentSeverities": [
+    "low",
+    "medium",
+    "high",
+    "critical"
+  ],
+  "reporterRoles": [
+    "rider",
+    "bystander",
+    "system"
+  ],
+  "responderTypes": [
+    "ambulance",
+    "police",
+    "fire",
+    "roadside_assistance"
+  ],
+  "defaultLocation": {
+    "label": "Placeholder Center (Chennai)",
+    "latitude": 13.0827,
+    "longitude": 80.2707
+  }
+}
